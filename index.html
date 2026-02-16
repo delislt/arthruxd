@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arthruxd — Página Inicial</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-orb orb-1" aria-hidden="true"></div>
+  <div class="bg-orb orb-2" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="topbar container">
+    <a class="brand" href="#">
+      <span class="brand-dot"></span>
+      arthruxd
+    </a>
+    <nav>
+      <ul class="menu">
+        <li><a href="#recursos">Recursos</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+    <button class="btn btn-outline">Entrar</button>
+  </header>
+
+  <main class="container hero">
+    <section class="hero-copy">
+      <p class="tag">Design moderno ✨</p>
+      <h1>Seu site com visual mais bonito, limpo e profissional.</h1>
+      <p class="subtitle">
+        Uma interface elegante com foco em legibilidade, contraste e identidade visual para causar uma ótima primeira impressão.
+      </p>
+      <div class="actions">
+        <button class="btn btn-primary">Começar agora</button>
+        <button class="btn btn-ghost">Ver demonstração</button>
+      </div>
+    </section>
+
+    <section class="showcase" aria-label="Cartão de estatísticas">
+      <article class="card">
+        <h2>Resultado visual</h2>
+        <p class="muted">Layout atualizado com mais harmonia e personalidade.</p>
+
+        <div class="stats" id="recursos">
+          <div>
+            <p class="stat-label">Conversão</p>
+            <p class="stat-value">+28%</p>
+          </div>
+          <div>
+            <p class="stat-label">Tempo no site</p>
+            <p class="stat-value">+41%</p>
+          </div>
+          <div>
+            <p class="stat-label">Satisfação</p>
+            <p class="stat-value">4.9/5</p>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <section class="container features" id="sobre">
+    <article class="feature-card">
+      <h3>Tipografia consistente</h3>
+      <p>Escala tipográfica clara para destacar títulos e melhorar leitura.</p>
+    </article>
+    <article class="feature-card">
+      <h3>Paleta equilibrada</h3>
+      <p>Gradientes suaves e cores com contraste para uma estética premium.</p>
+    </article>
+    <article class="feature-card" id="contato">
+      <h3>Componentes reutilizáveis</h3>
+      <p>Botões e cartões padronizados para manter identidade em todo o site.</p>
+    </article>
+  </section>
+</body>
+</html>
